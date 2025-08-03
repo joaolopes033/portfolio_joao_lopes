@@ -1,0 +1,166 @@
+:root {
+  --dark-bg: #2a303c;
+  --dark-text: #a6adbb;
+  --dark-title: #b3b9c5;
+  --dark-card: #1a1e27;
+  --blue-accent: #60a5fa;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body.modal-open {
+  overflow: hidden;
+  padding-right: var(--scrollbar-width, 0);
+}
+
+nav a {
+  transition: color 0.4s ease;
+}
+
+section {
+  scroll-margin-top: 80px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+section.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.container {
+  max-width: 100%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+#about img {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+#about p, #courses ul, #contact p {
+  hyphens: auto;
+  text-align: justify;
+}
+
+#modal {
+  transition: opacity 0.4s ease;
+}
+
+#modal-content.modal-active {
+  transform: scale(1);
+  opacity: 1;
+}
+
+#modal-image {
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  nav ul {
+    display: none;
+  }
+  #mobile-menu.active {
+    display: block;
+  }
+  .grid-cols-2, .grid-cols-3 {
+    grid-template-columns: 1fr;
+  }
+  h1 {
+    font-size: clamp(1.5rem, 5vw, 1.75rem);
+  }
+  h2 {
+    font-size: clamp(1.875rem, 6vw, 2.25rem);
+  }
+  h3 {
+    font-size: clamp(1.25rem, 4vw, 1.5rem);
+  }
+  p, li {
+    font-size: clamp(1rem, 3.5vw, 1.125rem);
+  }
+  #about img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .grid-cols-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+  #about img {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+@media (max-width: 1024px) {
+  #modal-image {
+    max-height: 80vh;
+  }
+}
+
+.dark {
+  background-color: var(--dark-bg);
+}
+
+.dark .bg-white {
+  background-color: var(--dark-card);
+}
+
+.dark .bg-gradient-to-r.from-white.to-gray-50 {
+  background-image: linear-gradient(to right, var(--dark-card), var(--dark-bg));
+}
+
+.dark .text-gray-900 {
+  color: var(--dark-text);
+}
+
+.dark .text-gray-600 {
+  color: var(--dark-text);
+}
+
+.dark .bg-gray-100 {
+  background-color: var(--dark-bg);
+}
+
+.dark .bg-gray-800 {
+  background-color: var(--dark-card);
+}
+
+.dark .bg-gray-900 {
+  background-color: var(--dark-card);
+}
+
+.dark .text-blue-500 {
+  color: var(--blue-accent);
+}
+
+.dark .hover\:text-blue-500:hover {
+  color: var(--blue-accent);
+}

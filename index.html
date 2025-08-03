@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>João Lopes - Portfólio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100 dark:bg-dark-bg text-gray-900 dark:text-dark-text transition-colors duration-500">
+  <header class="bg-gradient-to-r from-white to-gray-50 dark:from-dark-card dark:to-dark-bg shadow-lg sticky top-0 z-20">
+    <nav class="container mx-auto p-4 flex justify-between items-center">
+      <h1 class="text-2xl md:text-3xl font-bold text-gray-900 dark:text-dark-title">João Lopes</h1>
+      <div class="flex items-center">
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="#about" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Sobre</a></li>
+          <li><a href="#skills" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Habilidades</a></li>
+          <li><a href="#projects" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Projetos</a></li>
+          <li><a href="#courses" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Cursos</a></li>
+          <li><a href="#contact" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Contato</a></li>
+        </ul>
+        <button id="theme-toggle" class="ml-4 focus:outline-none">
+          <svg class="w-6 h-6 text-gray-900 dark:text-dark-text" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="sun" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            <path id="moon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+        <button id="menu-toggle" class="md:hidden ml-4 focus:outline-none">
+          <svg class="w-6 h-6 text-gray-900 dark:text-dark-text" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-dark-card shadow-lg">
+      <ul class="flex flex-col p-4 space-y-2">
+        <li><a href="#about" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Sobre</a></li>
+        <li><a href="#skills" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Habilidades</a></li>
+        <li><a href="#projects" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Projetos</a></li>
+        <li><a href="#courses" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Cursos</a></li>
+        <li><a href="#contact" class="hover:text-blue-500 dark:hover:text-blue-accent transition-colors duration-200">Contato</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container mx-auto p-4 sm:p-6 max-w-4xl">
+    <section id="about" class="py-10 sm:py-12 fade-in">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-gray-900 dark:text-dark-title">Sobre Mim</h2>
+      <div class="flex flex-col sm:flex-row items-center">
+        <img src="https://i.imgur.com/zsN7bcw.jpeg" alt="João Lopes" class="w-32 h-32 sm:w-40 sm:h-40 rounded-full mb-4 sm:mb-0 sm:mr-6 shadow-md object-cover">
+        <div>
+          <p class="text-lg sm:text-xl text-justify text-gray-900 dark:text-dark-text">Olá, sou <strong>João Lopes</strong>, 18 anos, desenvolvedor front-end iniciante com conhecimentos básicos em HTML5, CSS3 e JavaScript. Estou em processo de aprendizagem ativa por meio de cursos completos e projetos próprios, sempre buscando evoluir como profissional.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-10 sm:py-12 fade-in">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-gray-900 dark:text-dark-title">Habilidades</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <li class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text text-center text-lg font-semibold hover:scale-105 transition-transform duration-200 text-gray-900 dark:text-dark-text">HTML5</li>
+        <li class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text text-center text-lg font-semibold hover:scale-105 transition-transform duration-200 text-gray-900 dark:text-dark-text">CSS3</li>
+        <li class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text text-center text-lg font-semibold hover:scale-105 transition-transform duration-200 text-gray-900 dark:text-dark-text">JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="py-10 sm:py-12 fade-in">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-gray-900 dark:text-dark-title">Projetos</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text cursor-pointer hover:scale-105 transition-transform duration-200" onclick="openModal('https://i.imgur.com/v7mODC9.png')">
+          <img src="https://i.imgur.com/v7mODC9.png" alt="Site de cadastro de clientes – Ezetech" class="w-full h-48 object-cover rounded-md hover:opacity-80 transition-opacity">
+          <h3 class="text-xl font-semibold mt-2 text-gray-900 dark:text-dark-title">Site de Cadastro de Clientes – Ezetech</h3>
+        </div>
+        <div class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text cursor-pointer hover:scale-105 transition-transform duration-200" onclick="openModal('https://i.imgur.com/Mz7x9z8.png')">
+          <img src="https://i.imgur.com/Mz7x9z8.png" alt="The Last of Us Showcase" class="w-full h-48 object-cover rounded-md hover:opacity-80 transition-opacity">
+          <h3 class="text-xl font-semibold mt-2 text-gray-900 dark:text-dark-title">The Last of Us Showcase</h3>
+        </div>
+        <div class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text cursor-pointer hover:scale-105 transition-transform duration-200" onclick="openModal('https://i.imgur.com/Eg5VSsD.png')">
+          <img src="https://i.imgur.com/Eg5VSsD.png" alt="Landing Netflix" class="w-full h-48 object-cover rounded-md hover:opacity-80 transition-opacity">
+          <h3 class="text-xl font-semibold mt-2 text-gray-900 dark:text-dark-title">Landing Netflix</h3>
+        </div>
+        <div class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text cursor-pointer hover:scale-105 transition-transform duration-200" onclick="openModal('https://i.imgur.com/Z0GYLxS.png')">
+          <img src="https://i.imgur.com/Z0GYLxS.png" alt="IPhone Landing Page" class="w-full h-48 object-cover rounded-md hover:opacity-80 transition-opacity">
+          <h3 class="text-xl font-semibold mt-2 text-gray-900 dark:text-dark-title">IPhone Landing Page</h3>
+        </div>
+        <div class="bg-white dark:bg-dark-card p-4 rounded-lg shadow-sm border dark:border-dark-text cursor-pointer hover:scale-105 transition-transform duration-200" onclick="openModal('https://i.imgur.com/dQ7SZgq.png')">
+          <img src="https://i.imgur.com/dQ7SZgq.png" alt="Landing Page Food Peek" class="w-full h-48 object-cover rounded-md hover:opacity-80 transition-opacity">
+          <h3 class="text-xl font-semibold mt-2 text-gray-900 dark:text-dark-title">Landing Page Food Peek</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="py-10 sm:py-12 fade-in">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-gray-900 dark:text-dark-title">Cursos Realizados</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="text-xl sm:text-2xl font-semibold text-gray-900 dark:text-dark-title">Curso em Vídeo – Gustavo Guanabara</h3>
+          <ul class="list-disc pl-6 text-lg text-gray-900 dark:text-dark-text">
+            <li>HTML5 e CSS3 – Módulo 1 a 4 – 160 horas</li>
+            <li>JavaScript – 40 horas</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xl sm:text-2xl font-semibold text-gray-900 dark:text-dark-title">Complementares</h3>
+          <ul class="list-disc pl-6 text-lg text-gray-900 dark:text-dark-text">
+            <li>HTML e CSS – EAD Education</li>
+            <li>HTML e CSS – Upcursos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-10 sm:py-12 fade-in">
+      <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-gray-900 dark:text-dark-title">Contato</h2>
+      <p class="text-lg sm:text-xl text-gray-900 dark:text-dark-text">Nome: João Lopes</p>
+      <p class="text-lg sm:text-xl text-gray-900 dark:text-dark-text">E-mail: <a href="mailto:joaovitordebairroslopes@gmail.com" class="text-blue-500 dark:text-blue-accent hover:underline">joaovitordebairroslopes@gmail.com</a></p>
+      <p class="text-lg sm:text-xl text-gray-900 dark:text-dark-text">GitHub: <a href="https://github.com/joaolopes033" target="_blank" class="text-blue-500 dark:text-blue-accent hover:underline">github.com/joaolopes033</a></p>
+    </section>
+  </main>
+
+  <div id="modal" class="fixed inset-0 bg-dark-bg bg-opacity-75 hidden flex items-center justify-center z-30">
+    <div class="relative max-w-4xl w-full transform scale-95 opacity-0 transition-all duration-400 ease-in-out" id="modal-content">
+      <img id="modal-image" src="" alt="Projeto Ampliado" class="w-full h-auto rounded-lg border border-dark-text">
+    </div>
+  </div>
+
+  <footer class="bg-gradient-to-r from-white to-gray-50 dark:from-dark-card dark:to-dark-bg text-center p-4 shadow-lg">
+    <p class="text-lg text-gray-900 dark:text-dark-text">&copy; 2025 João   Lopes. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
